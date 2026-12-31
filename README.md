@@ -22,6 +22,12 @@ Of the 10% of plays the model rated riskiest, I skipped **75.1%**, compared with
 - **Split by time:** training 2023 to 2025, validation January to June 2026, test July 2026 onwards. The final model was retrained on 2023 to June 2026 before the test.
 - **Excluded:** plays with an "unknown" start reason (2,125 before the split), none of which was recorded as a skip.
 
+## How it was tested
+
+The model learned from past plays; models were compared in later months, and the chosen one was scored once on the newest months against two simple guesses. I also kept out inputs that would reveal the answer, such as play length.
+
+Not checked: whether the predicted probabilities are accurate, or how stable the scores are across other periods.
+
 ## Model choice (validation set)
 
 | Model | ROC AUC | Average precision |
@@ -45,5 +51,11 @@ The two models were practically tied, so I kept logistic regression because I am
 - Start times are estimates, because pauses are not recorded in play length.
 - No genre, tempo or mood data.
 
+## Run it
 
-The split dates assume a history that runs to late 2026. Raw data is not included because it holds personal information.
+1. Request your Extended streaming history from Spotify.
+2. Put the JSON files in a private Google Drive folder.
+3. Open the notebook in Google Colab, mount Drive and run the cells in order.
+
+
+The split dates assume a history that runs to late 2026. Raw data is not included because it contains personal information.
