@@ -14,6 +14,8 @@ Tested once on July to 24 December 2026 (7,549 plays the model had not seen).
 
 Of the 10% of plays the model rated riskiest, I skipped **75.1%**, compared with 27.9% of all test plays (about 2.7 times as often).
 
+![Actual skip rate by predicted risk](skip-by-tenth.png)
+
 ## Method
 
 - **Target:** a skip means the play ended because I pressed forward.
