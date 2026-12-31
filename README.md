@@ -36,7 +36,7 @@ Not checked: whether the predicted probabilities are accurate, or how stable the
 | Random forest | 0.802 | 0.574 |
 | Random forest without start reason | 0.770 | 0.518 |
 
-The two models were practically tied, so I kept logistic regression because I am more familiar with it.
+The two models were practically tied, so I kept logistic regression because it performed about the same and is simpler to explain.
 
 ## What I learned
 
